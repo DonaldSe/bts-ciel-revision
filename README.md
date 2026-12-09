@@ -107,3 +107,8 @@ Le contenu pédagogique s'appuie sur le **Repère pour la Formation BTS CIEL V2*
 ---
 
 🎓 *Bonne révision et bon courage pour l'examen !*
+
+---
+
+Copyright (c) 2026 Donald Se. Tous droits réservés.
+Aucune licence n'est accordée : copier, réutiliser ou modifier ce contenu n'est pas autorisé.
