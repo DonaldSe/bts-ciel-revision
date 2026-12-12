@@ -105,3 +105,22 @@ body{
   background:var(--accent);
   border-color:var(--accent);
 }
+
+/* Les formules KaTeX sont plus larges qu'un ecran de telephone : sans cela,
+   toute la page glisse de cote au lieu de la seule formule. */
+.katex-display {
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 6px;
+}
+
+.katex {
+    max-width: 100%;
+}
+
+@media (max-width: 640px) {
+    .katex-display > .katex {
+        text-align: left;
+    }
+}
