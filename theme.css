@@ -129,3 +129,19 @@ body{
         text-align: left;
     }
 }
+
+/* Sur un telephone, les trois blocs de l'en-tete se serrent au point de se
+   toucher : on les laisse passer a la ligne et on garde le retour lisible. */
+.masthead-top {
+    flex-wrap: wrap;
+    gap: 8px 16px;
+}
+
+.masthead-top a {
+    white-space: nowrap;
+}
+
+/* Un titre long poussait la page de quelques pixels vers la droite. */
+h1, h2, h3, h4 {
+    overflow-wrap: break-word;
+}
