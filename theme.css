@@ -116,7 +116,12 @@ body{
 }
 
 .katex {
+    /* inline par defaut : une largeur maximale ne s'applique qu'a un bloc */
+    display: inline-block;
     max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    vertical-align: middle;
 }
 
 @media (max-width: 640px) {
