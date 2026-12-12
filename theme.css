@@ -145,3 +145,13 @@ body{
 h1, h2, h3, h4 {
     overflow-wrap: break-word;
 }
+
+/* Un titre de section ne pouvait pas retrecir dans sa rangee : les mots longs
+   ("Caracterisation") depassaient alors du cadre. */
+.section-header > * {
+    min-width: 0;
+}
+
+.section-header h2 {
+    hyphens: auto;
+}
